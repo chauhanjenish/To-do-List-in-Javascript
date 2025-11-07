@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *
+    {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html,body
+    {
+        height: 100%;
+        width: 100%;
+    }
+    .parent
+    {
+        border: 1px solid black;
+        height: auto;
+        width: 30%;
+        text-align: center;
+        margin: 20px 0px 0px 150px;
+    }   
+    h1{
+        margin-bottom: 10px;
+        text-decoration: underline;
+        color: rgb(85, 85, 173);
+        text-align: center;
+    }
+    .main{
+        text-align: center;
+        width: 30%;
+        position: relative;
+        top: 10%;
+        left: 35%;
+        height: auto;
+        border: 1px solid black;   
+        background-color: blue;
+        color: white;     
+        border-top-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+    #list
+    {
+        list-style: none;
+    }
+</style>
+<body>
+    <h1>My Todo List</h1>
+    <div class="main">
+    <input type="text" id="task" value="" placeholder="Enter Task" style="margin-top: 10px;">
+    <button onclick="add()" style="padding: 0px 20px; background-color: green; color: white;">ADD</button>
+    <u><h3>Task:</h3></u>
+    <div class="parent">
+        <ul id="list">
+        </ul>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
